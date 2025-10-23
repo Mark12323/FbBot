@@ -28,7 +28,7 @@ public class FacebookBot2 {
     private static final Logger logger = LoggerFactory.getLogger(FacebookBot2.class);
     private WebDriver driver;
     private WebDriverWait wait;
-    private static final String OPENAI_API_KEY = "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"; // Use environment variable
+    private static final String OPENAI_API_KEY = "..."; // Use environment variable
     private static final int MAX_DAILY_INTERACTIONS = 70;
     private static final Duration NEW_POST_THRESHOLD = Duration.ofHours(18);
     private static final String[] KEYWORDS = {"help", "advice", "?", "diet", "weight", "pain", "tips", "similar experience", "symptoms", "food", "aching", "success stories"};
@@ -93,7 +93,7 @@ public class FacebookBot2 {
         try {
             // Attempt login
             try {
-                loginToFacebook(driver[0], "markintospave@gmail.com", "1@Markinto@1");
+                loginToFacebook(driver[0], "...", "...");
             } catch (Exception e) {
                 System.err.println("[ERROR] Login failed: " + e.getMessage());
                 driver[0].quit();
